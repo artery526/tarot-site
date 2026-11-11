@@ -683,6 +683,13 @@ if (classroomGroupsElement) {
     47: "https://vt.tiktok.com/ZSpNYmPCn/",
     48: "https://vt.tiktok.com/ZSpFWqskD/",
     49: "https://vt.tiktok.com/ZSpFWx8Ky/",
+    64: "https://vt.tiktok.com/ZSpm8qmp5/",
+    65: "https://vt.tiktok.com/ZSpm8QqmM/",
+    66: "https://vt.tiktok.com/ZSpm8ntr7/",
+    67: "https://vt.tiktok.com/ZSpm8gft9/",
+    68: "https://vt.tiktok.com/ZSpm8xH6C/",
+    69: "https://vt.tiktok.com/ZSpm8nWeR/",
+    70: "https://vt.tiktok.com/ZSpm8bw43/",
   };
 
   classroomGroups.forEach((group) => {
